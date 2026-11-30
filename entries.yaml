@@ -105,10 +105,10 @@
 - name: PixMo-Cap
   url: https://huggingface.co/datasets/allenai/pixmo-cap
   docs_url: https://molmo.allenai.org/blog
-  description: 717K dense image captions averaging ~200 words, recorded by human annotators and transcribed via LLM. Pretraining data for the Molmo VLM family. ODC-BY-1.0.
+  description: 717K dense image captions averaging ~200 words, recorded by human annotators and transcribed via LLM. Pretraining data for the Molmo VLM family. ODC-By-1.0.
   category: image-text-datasets
   github: allenai/molmo
-  license: ODC-BY-1.0
+  license: ODC-By-1.0
   b2_integration: ""
   last_verified: 2026-04-21
 
@@ -375,7 +375,7 @@
 
 - name: YODAS2
   url: https://huggingface.co/datasets/espnet/yodas2
-  description: Long-form multilingual speech corpus from YouTube (24 kHz), segmented into aligned utterances. CC-BY-3.0.
+  description: "Long-form multilingual YouTube speech corpus (24 kHz): one record per full video, with timestamped utterance transcripts. CC-BY-3.0."
   category: audio-and-speech-datasets
   license: CC-BY-3.0
   b2_integration: ""
@@ -383,17 +383,17 @@
 
 - name: WAXAL
   url: https://huggingface.co/datasets/google/WaxalNLP
-  description: Google speech corpus for about 24 African languages with ASR and TTS data. CC-BY-SA-4.0 and CC-BY-4.0, varying by subset.
+  description: "Google speech corpus for African languages: ASR data in 19 languages and TTS data in 17. CC-BY-SA-4.0 or CC-BY-4.0, varying by language."
   category: audio-and-speech-datasets
-  license: CC-BY-SA-4.0 AND CC-BY-4.0
+  license: CC-BY-SA-4.0
   b2_integration: ""
   last_verified: 2026-11-30
 
 - name: Granary-v2
   url: https://huggingface.co/datasets/nvidia/Granary-v2
-  description: NVIDIA labels and instruction pairs for 48-language ASR, translation, and speech QA, re-derived from public corpora; audio is fetched separately. OpenMDW-1.1, with CC-BY-SA-4.0 for one subset. Distinct from Granary v1.
+  description: NVIDIA label manifests and instruction pairs for ASR, translation, and speech QA in 48 languages over 16 public source corpora; audio is obtained separately. OpenMDW-1.1, except the People's Speech subset (CC-BY-SA-4.0).
   category: audio-and-speech-datasets
-  license: OpenMDW-1.1 AND CC-BY-SA-4.0
+  license: OpenMDW-1.1
   b2_integration: ""
   last_verified: 2026-11-30
 
@@ -462,7 +462,7 @@
 
 - name: FinePDFs
   url: https://huggingface.co/datasets/HuggingFaceFW/finepdfs
-  description: Text extracted from about 475M PDFs in 1,733 languages, roughly 3T tokens, from HuggingFace FineWeb. ODC-By-1.0.
+  description: Text extracted from about 475M PDFs in 1,733 languages (~3T tokens), sourced from Common Crawl by the HuggingFace FineWeb team. ODC-By-1.0.
   category: document-and-text-datasets
   license: ODC-By-1.0
   b2_integration: ""
@@ -689,7 +689,7 @@
 
 - name: marker
   url: https://github.com/datalab-to/marker
-  description: Converts PDFs and other documents to Markdown or JSON with layout and table handling, for building document datasets. Code Apache-2.0; model weights under a modified OpenRAIL-M license.
+  description: Converts PDFs and other documents to Markdown or JSON with layout and table handling, for building document datasets. Code Apache-2.0; model weights under a modified OpenRAIL-M license (commercial use limited above $5M funding/revenue).
   category: data-curation-and-labeling
   github: datalab-to/marker
   license: Apache-2.0
