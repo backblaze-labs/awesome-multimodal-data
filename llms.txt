@@ -32,7 +32,7 @@
 - [PangeaInstruct](https://huggingface.co/datasets/neulab/PangeaInstruct): 6.45M multilingual multimodal instruction-tuning samples spanning 39 languages and 29 source datasets. Covers VQA, OCR, captioning, and cultural tasks. Training data for the Pangea-7B MLLM. Apache-2.0.
   - docs: https://github.com/neulab/Pangea
 - [PixelProse / Docmatix](https://huggingface.co/datasets/HuggingFaceM4/Docmatix): Large-scale document-image instruction dataset from HuggingFace. Useful for training multimodal document-QA models.
-- [PixMo-Cap](https://huggingface.co/datasets/allenai/pixmo-cap): 717K dense image captions averaging ~200 words, recorded by human annotators and transcribed via LLM. Pretraining data for the Molmo VLM family. ODC-BY-1.0.
+- [PixMo-Cap](https://huggingface.co/datasets/allenai/pixmo-cap): 717K dense image captions averaging ~200 words, recorded by human annotators and transcribed via LLM. Pretraining data for the Molmo VLM family. ODC-By-1.0.
   - docs: https://molmo.allenai.org/blog
 - [ReCap-DataComp-1B](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B): 1.3B DataComp-1B images recaptioned with LLaVA-1.5-LLaMA3-8B. Longer, more detailed captions improve CLIP and text-to-image training. ICML 2025.
   - docs: https://github.com/UCSC-VLAA/Recap-DataComp-1B
@@ -77,14 +77,14 @@
   - docs: https://github.com/gorjanradevski/dave
 - [Emilia](https://huggingface.co/datasets/amphion/Emilia-Dataset): 100k+ hours of multilingual, in-the-wild speech data from the Amphion team. Backbone for modern open TTS training.
   - docs: https://github.com/open-mmlab/Amphion
-- [Granary-v2](https://huggingface.co/datasets/nvidia/Granary-v2): NVIDIA labels and instruction pairs for 48-language ASR, translation, and speech QA, re-derived from public corpora; audio is fetched separately. OpenMDW-1.1, with CC-BY-SA-4.0 for one subset. Distinct from Granary v1.
+- [Granary-v2](https://huggingface.co/datasets/nvidia/Granary-v2): NVIDIA label manifests and instruction pairs for ASR, translation, and speech QA in 48 languages over 16 public source corpora; audio is obtained separately. OpenMDW-1.1, except the People's Speech subset (CC-BY-SA-4.0).
 - [LibriSpeech](https://www.openslr.org/12): 1,000-hour English speech corpus derived from LibriVox. The long-running default ASR benchmark.
 - [MuAViC](https://github.com/facebookresearch/muavic): 1,200-hour multilingual audio-visual corpus from TED/TEDx talks in 9 languages with transcriptions and speech-to-text translation labels. First open benchmark for audio-visual speech translation. CC-BY-NC-4.0.
   - docs: https://ai.meta.com/blog/muavic-audio-visual-speech-translation-benchmark/
 - [WavCaps](https://huggingface.co/datasets/cvssp/WavCaps): 400k weakly-labelled audio clips with ChatGPT-generated captions from FreeSound, BBC Sound Effects, and AudioSet. Academic use only.
   - docs: https://github.com/XinhaoMei/WavCaps
-- [WAXAL](https://huggingface.co/datasets/google/WaxalNLP): Google speech corpus for about 24 African languages with ASR and TTS data. CC-BY-SA-4.0 and CC-BY-4.0, varying by subset.
-- [YODAS2](https://huggingface.co/datasets/espnet/yodas2): Long-form multilingual speech corpus from YouTube (24 kHz), segmented into aligned utterances. CC-BY-3.0.
+- [WAXAL](https://huggingface.co/datasets/google/WaxalNLP): Google speech corpus for African languages: ASR data in 19 languages and TTS data in 17. CC-BY-SA-4.0 or CC-BY-4.0, varying by language.
+- [YODAS2](https://huggingface.co/datasets/espnet/yodas2): Long-form multilingual YouTube speech corpus (24 kHz): one record per full video, with timestamped utterance transcripts. CC-BY-3.0.
 
 ## Document and Text Datasets
 
@@ -95,7 +95,7 @@
   - docs: https://huggingface.co/collections/PleIAs/common-corpus-65d46e3ea3980fdcd66a5613
 - [DCLM-Baseline](https://huggingface.co/datasets/mlfoundations/dclm-baseline-1.0): 4T-token filtered web corpus from 240T-token Common Crawl pool. Trains 7B models to 64% MMLU at 2.6T tokens. NeurIPS 2024.
   - docs: https://github.com/mlfoundations/dclm
-- [FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs): Text extracted from about 475M PDFs in 1,733 languages, roughly 3T tokens, from HuggingFace FineWeb. ODC-By-1.0.
+- [FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs): Text extracted from about 475M PDFs in 1,733 languages (~3T tokens), sourced from Common Crawl by the HuggingFace FineWeb team. ODC-By-1.0.
 - [FineWeb / FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb): 15T high-quality English tokens filtered from 96 Common Crawl dumps. Edu variant is ~1.3T educational-content tokens.
   - docs: https://huggingface.co/blog/fineweb
 - [PDFA-eng-wds](https://huggingface.co/datasets/pixparse/pdfa-eng-wds): 18M English PDF pages (~9.7B tokens) in WebDataset shards with per-word bounding boxes, line-level OCR, and embedded-image annotations. Pretraining corpus for OCR-free document VLMs; used by IDEFICS2. Common Crawl terms.
@@ -136,7 +136,7 @@
   - docs: https://github.com/modelscope/data-juicer/blob/main/docs/Operators.md
 - [Docling](https://github.com/docling-project/docling): Document-to-AI-format conversion pipeline supporting PDF, DOCX, PPTX, images, and audio. Extracts layout, tables, charts, and text into Markdown/JSON for multimodal training pipelines. MIT.
   - docs: https://docling-project.github.io/docling/
-- [marker](https://github.com/datalab-to/marker): Converts PDFs and other documents to Markdown or JSON with layout and table handling, for building document datasets. Code Apache-2.0; model weights under a modified OpenRAIL-M license.
+- [marker](https://github.com/datalab-to/marker): Converts PDFs and other documents to Markdown or JSON with layout and table handling, for building document datasets. Code Apache-2.0; model weights under a modified OpenRAIL-M license (commercial use limited above $5M funding/revenue).
 - [NeMo Curator](https://github.com/NVIDIA-NeMo/Curator): GPU-accelerated curation toolkit from NVIDIA. Handles text, image, video, and audio at scale using RAPIDS and Ray. Apache-2.0.
   - docs: https://docs.nvidia.com/nemo-framework/user-guide/latest/datacuration/index.html
 - [olmOCR](https://github.com/allenai/olmocr): Toolkit that converts PDFs and page images into clean text with a vision-language model, for building document training corpora.
