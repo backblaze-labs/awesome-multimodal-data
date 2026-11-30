@@ -373,6 +373,30 @@
   b2_integration: ""
   last_verified: 2026-06-01
 
+- name: YODAS2
+  url: https://huggingface.co/datasets/espnet/yodas2
+  description: Long-form multilingual speech corpus from YouTube (24 kHz), segmented into aligned utterances. CC-BY-3.0.
+  category: audio-and-speech-datasets
+  license: CC-BY-3.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: WAXAL
+  url: https://huggingface.co/datasets/google/WaxalNLP
+  description: Google speech corpus for about 24 African languages with ASR and TTS data. CC-BY-SA-4.0 and CC-BY-4.0, varying by subset.
+  category: audio-and-speech-datasets
+  license: CC-BY-SA-4.0 AND CC-BY-4.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Granary-v2
+  url: https://huggingface.co/datasets/nvidia/Granary-v2
+  description: NVIDIA labels and instruction pairs for 48-language ASR, translation, and speech QA, re-derived from public corpora; audio is fetched separately. OpenMDW-1.1, with CC-BY-SA-4.0 for one subset. Distinct from Granary v1.
+  category: audio-and-speech-datasets
+  license: OpenMDW-1.1 AND CC-BY-SA-4.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Document and Text Datasets ----------------
 
 - name: FineWeb / FineWeb-Edu
@@ -436,6 +460,14 @@
   b2_integration: ""
   last_verified: 2026-06-01
 
+- name: FinePDFs
+  url: https://huggingface.co/datasets/HuggingFaceFW/finepdfs
+  description: Text extracted from about 475M PDFs in 1,733 languages, roughly 3T tokens, from HuggingFace FineWeb. ODC-By-1.0.
+  category: document-and-text-datasets
+  license: ODC-By-1.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Data Loading and Streaming ----------------
 
 - name: WebDataset
@@ -495,6 +527,28 @@
     - {language: Rust}
   b2_integration: ""
   last_verified: 2026-04-17
+
+- name: Megatron Energon
+  url: https://github.com/NVIDIA/Megatron-Energon
+  description: Multimodal data loader for Megatron built on WebDataset, with a metadata layer, dataset blending, sequence packing, and mid-epoch resume.
+  category: data-loading-and-streaming
+  github: NVIDIA/Megatron-Energon
+  license: BSD-3-Clause
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Lhotse
+  url: https://github.com/lhotse-speech/lhotse
+  description: Speech and audio data preparation and loading toolkit with cut manifests, sharded and streaming IO, and dynamic batching.
+  category: data-loading-and-streaming
+  github: lhotse-speech/lhotse
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Data Curation and Labeling ----------------
 
@@ -633,6 +687,17 @@
   b2_integration: ""
   last_verified: 2026-05-04
 
+- name: marker
+  url: https://github.com/datalab-to/marker
+  description: Converts PDFs and other documents to Markdown or JSON with layout and table handling, for building document datasets. Code Apache-2.0; model weights under a modified OpenRAIL-M license.
+  category: data-curation-and-labeling
+  github: datalab-to/marker
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Embedding and Indexing Models ----------------
 
 - name: olmOCR
@@ -747,6 +812,17 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-05-04
+
+- name: Qwen3-VL-Embedding
+  url: https://github.com/QwenLM/Qwen3-VL-Embedding
+  description: Multimodal embedding (2B, 8B) and reranker models for text, image, screenshot, and video retrieval, built on Qwen3-VL.
+  category: embedding-and-indexing-models
+  github: QwenLM/Qwen3-VL-Embedding
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Templates and Example Projects ----------------
 
